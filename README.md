@@ -65,5 +65,3 @@ In the root directory, run ```make```.
 
 In the root directory, run ```./client``` and your commands 
 
-## Ways to improve:
-Break the client.c file into multiple files. I was thinking about user.c, movie.c and collection.c but ran out of time 
